@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Phrases</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        .card {
+            width: 300px;
+            height: 200px;
+            perspective: 1000px;
+        }
+        .card-inner {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+            box-shadow: 0 4px 8px #a76a9c;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .card.is-flipped .card-inner {
+            transform: rotateY(180deg);
+        }
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5em;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 10px;
+        }
+        .card-front {
+            background-color: #a76a9c;
+            color: white;
+        }
+        .card-back {
+            background-color: #f9f9f9;
+            color: #333;
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">STUNNING FINISH</div>
+            <div class="card-back">ШИКАРНЫЙ ОКОНЧАТЕЛЬНЫЙ ВИД</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">IT IS ESSENTIAL</div>
+            <div class="card-back">ОБЯЗАТЕЛЬНО</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">EXCESS SHINE</div>
+            <div class="card-back">ИЗБЫТОЧНЫЙ БЛЕСК</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TIPS AND TRICKS</div>
+            <div class="card-back">СОВЕТЫ И РЕКОМЕНДАЦИИ</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">A FLAWLESS LOOK</div>
+            <div class="card-back">БЕЗУПРЕЧНЫЙ ВНЕШНИЙ ВИД</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">CLOGGED PORES</div>
+            <div class="card-back">ЗАБИТЫЕ ПОРЫ</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">BREAKOUTS</div>
+            <div class="card-back">ВЫСЫПАНИЯ</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TO GET A SHINE-FREE GLOW</div>
+            <div class="card-back">ПОЛУЧИТЬ СИЯНИЕ БЕЗ БЛЕСКА</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TO COMBAT THE ROOT CAUSES OF OILY SKIN</div>
+            <div class="card-back">ПРОТИВОДЕЙСТВОВАТЬ ОСНОВНЫМ ПРИЧИНАМ ЖИРНОЙ КОЖИ</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TO REMOVE IMPURITIES</div>
+            <div class="card-back">УДАЛЯТЬ ЗАГРЯЗНЕНИЯ</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TO MAINTAIN SKIN BALANCE</div>
+            <div class="card-back">ПОДДЕРЖИВАТЬ КОЖНЫЙ БАЛАНС</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">YOU CAN PAMPER YOURSELF WITH..</div>
+            <div class="card-back">ВЫ МОЖЕТЕ ПОБАЛОВАТЬ СЕБЯ..</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">REFRESHED AND REJUVENATED SKIN</div>
+            <div class="card-back">ВОССТАНОВЛЕННАЯ И ОБНОВЛЕННАЯ КОЖА</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TO NOURISH THE SKIN</div>
+            <div class="card-back">ПИТАТЬ КОЖУ</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">TO SOOTHE THE SKIN</div>
+            <div class="card-back">УСПОКОИТЬ КОЖУ</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">MAKE UP SUGGESTIONS</div>
+            <div class="card-back">ИДЕИ И ПРЕДЛОЖЕНИЯ ПО МЕЙКАПУ</div>
+        </div>
+    </div>
+
+</body>
+</html>
